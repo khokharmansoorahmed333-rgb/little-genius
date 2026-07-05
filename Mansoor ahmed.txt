@@ -1,0 +1,92 @@
+
+Task1
+
+Q1.what is a python list?
+Ans:A list in Python is a built-in data structure used to store multiple items in a single variable. Lists are.
+Q2. Why do programmers use lists instead of creating many separate variables?
+Ans:Programmers use lists instead of many separate variables because lists store multiple related values in one variable.
+Q3.Write two real-life examples where lists can be used.
+Ans:Store the names of students in a class, such as ["Ali", "Sara", "Ahmed", "Fatima"].
+
+Task2
+
+1. Ordered
+-A Python list is ordered, meaning items are stored in a fixed sequence. Each item has a position (index), and that order does not change unless you modify the list.
+
+2. Mutable
+
+A Python list is mutable, meaning you can change its items after creating it. You can update, add, or remove elements.
+
+3. Allows Duplicate Values
+
+A Python list allows duplicate values, meaning the same value can appear more than once in the same list
+
+Task3
+• Which item is at index 0?
+Ans: Apple.
+• Which item is at index 3?
+Ans: orange
+• What is the difference between positive and negative indexing?
+Ans:  The difference between positive indexing and negative indexing is how elements in a sequence (such as a list or string) are accessed.
+Task 4: List Methods
+append()
+
+Purpose: Adds an item at the end of the list.
+Explanation: It is used to insert a new element at the last position.
+
+insert()
+
+Purpose: Adds an item at a specific position in the list.
+Explanation: It places a new element at the given index.
+
+remove()
+
+Purpose: Removes a specific item by value.
+Explanation: It deletes the first matching value from the list.
+
+pop()
+
+Purpose: Removes and returns an item from the list.
+Explanation: It removes the last item (or a specific index if given).
+
+len()
+
+Purpose: Returns the number of items in the list.
+Explanation: It counts how many elements are present in the list.
+
+
+
+Task 5: Predict the Output
+Code:
+colors = ["Red", "Blue"]
+colors. append("Green")
+colors. insert(1, "Yellow")
+colors. remove("Blue")
+print(colors)
+Step-by-step explanation:
+Start list: ["Red", "Blue"]
+
+append("Green") → add at end → ["Red", "Blue", "Green"]
+insert(1, "Yellow") → add at index 1 → ["Red", "Yellow", "Blue", "Green"]
+remove("Blue") → delete Blue → ["Red", "Yellow", "Green"]
+Expected Output:
+['Red', 'Yellow', 'Green']
+
+
+
+Task 6: Real-Life Applications
+1. Student Attendance List
+Scenario: A teacher records students present in class.
+List items: ["Ali", "Sara", "Ahmed"]
+Why list? Easy to add or remove students daily and keep order.
+2. Shopping List
+Scenario: A person writes items to buy from a store.
+List items: ["Milk", "Bread", "Eggs"]
+Why list? Items can be added or removed easily as needed.
+3. Music Playlist
+Scenario: A user plays songs on a music app.
+List items: ["Song1", "Song2", "Song3"]
+Why list? Songs are stored in order and can be changed anytime.
+
+
+
